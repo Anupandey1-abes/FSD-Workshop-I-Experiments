@@ -1,8 +1,8 @@
 # FSD Workshop-I Experiments (25VA351)
 
-- **Name:** Shivam Sharma
-- **Roll No.:** 2500320310112
-- **Branch:** ECE A (B.Tech 2nd Year)
+- **Name:** Anu Pandey
+- **Roll No.:** 2500320310025
+- **Branch:** ECE (B.Tech 2nd Year)
 
 ## Index
 | No. | Experiment | Folder |
